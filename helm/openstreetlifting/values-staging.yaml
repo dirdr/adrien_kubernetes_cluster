@@ -6,7 +6,7 @@ telemetry:
   traceSampleRatio: "1.0"
 frontend:
   image:
-    tag: "sha-94dfaa5"
+    tag: "sha-31a60a0"
   resources:
     limits:
       cpu: 250m
@@ -17,7 +17,7 @@ backend:
     labels:
       release: kube-prometheus-stack
   image:
-    tag: "sha-80cbaa0"
+    tag: "sha-31a60a0"
   existingSecret: ""
   resources:
     limits:
@@ -25,7 +25,7 @@ backend:
       memory: 128Mi
 importer:
   image:
-    tag: "sha-80cbaa0"
+    tag: "sha-31a60a0"
   args:
     - competitions
     - ./data/competitions
