@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: ghcr.io/dirdr/utazon-backend
-  tag: "sha-7c2af13"
+  tag: "sha-01211da"
   pullPolicy: Always
 
 service:
