@@ -3,3 +3,8 @@ cluster:
   # holds anything worth sizing for.
   storage:
     size: 5Gi
+  resources:
+    requests:
+      memory: 128Mi
+    limits:
+      memory: 384Mi

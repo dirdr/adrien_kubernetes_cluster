@@ -5,6 +5,11 @@ cluster:
   imageName: ghcr.io/cloudnative-pg/postgresql:19.0-system-trixie
   storage:
     size: 10Gi
+  resources:
+    requests:
+      memory: 384Mi
+    limits:
+      memory: 768Mi
   database: appdb
   owner: appuser
 

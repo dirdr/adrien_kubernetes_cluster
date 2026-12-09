@@ -98,7 +98,11 @@ persistence:
   size: 20Gi
 
 # Resource requests and limits for the container.
-resources: {}
+resources:
+  requests:
+    memory: 384Mi
+  limits:
+    memory: 768Mi
 
 # Pod-level security context. Applied to every container in the pod.
 # The defaults are sufficient for the `baseline` Pod Security Standard.

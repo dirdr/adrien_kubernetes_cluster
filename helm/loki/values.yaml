@@ -21,9 +21,9 @@ singleBinary:
     size: 10Gi
   resources:
     requests:
-      memory: 256Mi
+      memory: 384Mi
     limits:
-      memory: 512Mi
+      memory: 768Mi
 read:
   replicas: 0
 write:
@@ -37,12 +37,14 @@ gateway:
 test:
   enabled: false
 chunksCache:
+  allocatedMemory: 64
   resources:
     requests:
       memory: 64Mi
     limits:
       memory: 128Mi
 resultsCache:
+  allocatedMemory: 32
   resources:
     requests:
       memory: 32Mi
