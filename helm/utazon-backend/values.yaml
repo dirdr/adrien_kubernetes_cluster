@@ -19,10 +19,10 @@ secretName: utazon-backend-secrets
 resources:
   requests:
     cpu: 100m
-    memory: 128Mi
+    memory: 32Mi
   limits:
     cpu: 250m
-    memory: 256Mi
+    memory: 64Mi
 
 securityContext:
   runAsNonRoot: true

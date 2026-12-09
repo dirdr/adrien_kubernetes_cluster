@@ -30,3 +30,9 @@ postgresql:
     username: umami
     # References keys "password" and "postgres-password" in the umami-secrets SealedSecret
     existingSecret: umami-secrets
+
+resources:
+  requests:
+    memory: 256Mi
+  limits:
+    memory: 512Mi

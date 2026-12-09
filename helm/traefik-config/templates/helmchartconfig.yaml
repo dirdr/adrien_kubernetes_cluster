@@ -5,6 +5,11 @@ metadata:
   namespace: kube-system
 spec:
   valuesContent: |-
+    resources:
+      requests:
+        memory: 128Mi
+      limits:
+        memory: 256Mi
     service:
       spec:
         externalTrafficPolicy: Local

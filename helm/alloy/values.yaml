@@ -8,6 +8,11 @@ controller:
           type: DirectoryOrCreate
 
 alloy:
+  resources:
+    requests:
+      memory: 128Mi
+    limits:
+      memory: 256Mi
   storagePath: /var/lib/alloy
   mounts:
     varlog: true

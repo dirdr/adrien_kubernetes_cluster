@@ -49,10 +49,10 @@ grafana:
   resources:
     requests:
       cpu: 50m
-      memory: 128Mi
+      memory: 384Mi
     limits:
       cpu: 200m
-      memory: 512Mi
+      memory: 768Mi
 
 prometheus:
   prometheusSpec:
@@ -73,10 +73,10 @@ prometheus:
     resources:
       requests:
         cpu: 100m
-        memory: 512Mi
+        memory: 1Gi
       limits:
         cpu: 500m
-        memory: 1Gi
+        memory: 1536Mi
 
 alertmanager:
   alertmanagerSpec:

@@ -20,6 +20,8 @@ backend:
     tag: "sha-7f434fa"
   existingSecret: ""
   resources:
+    requests:
+      memory: 32Mi
     limits:
       cpu: 250m
       memory: 128Mi

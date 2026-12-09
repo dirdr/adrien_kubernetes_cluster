@@ -8,6 +8,8 @@ spec:
   imageName: {{ .Values.cluster.imageName }}
   storage:
     size: {{ .Values.cluster.storage.size }}
+  resources:
+    {{- toYaml .Values.cluster.resources | nindent 4 }}
   bootstrap:
     initdb:
       database: {{ .Values.cluster.database }}
