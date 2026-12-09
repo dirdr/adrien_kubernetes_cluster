@@ -1,0 +1,35 @@
+image:
+  repository: ghcr.io/home-assistant/home-assistant
+  tag: "2026.12.1"
+  pullPolicy: IfNotPresent
+
+timezone: Europe/Paris
+
+configuration: |
+  default_config:
+
+  http:
+    use_x_forwarded_for: true
+    trusted_proxies:
+      - 10.42.0.0/16
+    ip_ban_enabled: true
+    login_attempts_threshold: 5
+
+ingress:
+  className: traefik
+  host: ha.adrienpelfresne.com
+  annotations:
+    traefik.ingress.kubernetes.io/router.entrypoints: websecure
+    traefik.ingress.kubernetes.io/router.tls: "true"
+    traefik.ingress.kubernetes.io/router.tls.certresolver: letsencrypt
+
+persistence:
+  storageClass: ""
+  size: 5Gi
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    memory: 1Gi
