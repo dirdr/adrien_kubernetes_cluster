@@ -6,7 +6,7 @@ telemetry:
   traceSampleRatio: "1.0"
 frontend:
   image:
-    tag: "sha-a860783"
+    tag: "sha-62b7e2a"
   resources:
     limits:
       cpu: 250m
