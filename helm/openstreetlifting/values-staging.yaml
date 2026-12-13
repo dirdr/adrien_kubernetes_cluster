@@ -17,7 +17,7 @@ backend:
     labels:
       release: kube-prometheus-stack
   image:
-    tag: "sha-760484f"
+    tag: "sha-661ede2"
   existingSecret: ""
   resources:
     requests:
@@ -27,7 +27,7 @@ backend:
       memory: 128Mi
 importer:
   image:
-    tag: "sha-760484f"
+    tag: "sha-661ede2"
   args:
     - competitions
     - ./data/competitions
