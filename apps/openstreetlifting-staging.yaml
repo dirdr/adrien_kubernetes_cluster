@@ -11,7 +11,7 @@ spec:
   project: default
   sources:
     - repoURL: https://github.com/openstreetlifting/openstreetlifting.git
-      targetRevision: 8894cb1e0e638fb1f55fd7488cf4fb304c624301
+      targetRevision: 1ad085d746d1fa4fa39fbcb20850e112ceea515a
       path: charts/
       helm:
         valueFiles:
