@@ -6,6 +6,7 @@ telemetry:
   traceSampleRatio: "1.0"
 frontend:
   image:
+    repository: ghcr.io/openstreethub/frontend
     tag: "sha-1ad085d"
   resources:
     limits:
@@ -17,6 +18,7 @@ backend:
     labels:
       release: kube-prometheus-stack
   image:
+    repository: ghcr.io/openstreethub/backend
     tag: "sha-a7f4475"
   existingSecret: ""
   resources:
@@ -27,6 +29,7 @@ backend:
       memory: 128Mi
 importer:
   image:
+    repository: ghcr.io/openstreethub/importer
     tag: "sha-a7f4475"
   args:
     - competitions

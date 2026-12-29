@@ -12,7 +12,7 @@ spec:
   sources:
     # Pinned to the release tag, so a chart change on main cannot reach
     # production without a release. Bumped by the release workflow.
-    - repoURL: https://github.com/openstreetlifting/openstreetlifting.git
+    - repoURL: https://github.com/openstreethub/openstreetlifting.git
       targetRevision: v0.96.0
       path: charts/
       helm:
