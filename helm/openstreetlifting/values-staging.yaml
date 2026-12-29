@@ -7,7 +7,7 @@ telemetry:
 frontend:
   image:
     repository: ghcr.io/openstreethub/frontend
-    tag: "sha-1ad085d"
+    tag: "sha-ba81d29"
   resources:
     limits:
       cpu: 250m
@@ -19,7 +19,7 @@ backend:
       release: kube-prometheus-stack
   image:
     repository: ghcr.io/openstreethub/backend
-    tag: "sha-a7f4475"
+    tag: "sha-ba81d29"
   existingSecret: ""
   resources:
     requests:
@@ -30,7 +30,7 @@ backend:
 importer:
   image:
     repository: ghcr.io/openstreethub/importer
-    tag: "sha-a7f4475"
+    tag: "sha-ba81d29"
   args:
     - competitions
     - ./data/competitions
