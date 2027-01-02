@@ -19,7 +19,7 @@ backend:
       release: kube-prometheus-stack
   image:
     repository: ghcr.io/openstreethub/backend
-    tag: "sha-000d99d"
+    tag: "sha-1c430da"
   existingSecret: ""
   resources:
     requests:
@@ -30,7 +30,7 @@ backend:
 importer:
   image:
     repository: ghcr.io/openstreethub/importer
-    tag: "sha-000d99d"
+    tag: "sha-1c430da"
   args:
     - competitions
     - ./data/competitions
