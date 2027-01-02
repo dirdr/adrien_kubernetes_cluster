@@ -7,7 +7,7 @@ telemetry:
 frontend:
   image:
     repository: ghcr.io/openstreethub/frontend
-    tag: "0.98.0"
+    tag: "0.98.1"
   env:
     posthogProjectToken: "phc_wWkGaC2926vb4W3Xkq7jT7GGcsnArBQBrkz5DTnW4R7R"
 backend:
@@ -17,7 +17,7 @@ backend:
       release: kube-prometheus-stack
   image:
     repository: ghcr.io/openstreethub/backend
-    tag: "0.98.0"
+    tag: "0.98.1"
   existingSecret: osl-backend-secret
   sealedSecret:
     encryptedData:
@@ -25,7 +25,7 @@ backend:
 importer:
   image:
     repository: ghcr.io/openstreethub/importer
-    tag: "0.98.0"
+    tag: "0.98.1"
   args:
     - competitions
     - ./data/competitions
