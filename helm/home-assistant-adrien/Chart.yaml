@@ -1,0 +1,9 @@
+apiVersion: v2
+name: home-assistant
+description: Helm chart for Home Assistant
+type: application
+version: 0.1.0
+appVersion: "2026.12.1"
+home: https://www.home-assistant.io
+sources:
+  - https://github.com/home-assistant/core
